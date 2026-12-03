@@ -1,0 +1,25 @@
+PROP_ID,FACILITY_NAME,STREET_ADDRESS,CITY,STATE,POSTAL_CODE,CONSTRUCTION_RATING,OCCUPANCY_CLASS,TOTAL_INSURED_VALUE
+LOC-001,Savannah Logistics Hub,1400 Harbor Blvd,Savannah,GA,31401,Reinforced Concrete Frame,Warehouse - Cold Storage,28500000
+LOC-002,Tampa Bay Fulfillment Center,8200 Causeway Blvd,Tampa,FL,33619,Precast Concrete Tilt-Up,E-Commerce Distribution,55000000
+LOC-003,Miami River Marine Terminal,2500 NW North River Dr,Miami,FL,33125,Heavy Steel Frame with Concrete,Maritime Freight Logistics,36500000
+LOC-004,Charleston Harbor Storage,410 Morrison Dr,Charleston,SC,29403,Masonry Non-Combustible,General Warehousing,17500000
+LOC-005,Wilmington Chemical Storage,3300 River Rd,Wilmington,NC,28412,Fire-Resistive Concrete Encased,Chemical Processing & Bulk Liquids,56000000
+LOC-006,Jacksonville Intermodal Yard,9600 New Berlin Rd,Jacksonville,FL,32226,Non-Combustible Steel Frame,Intermodal Rail Logistics,25500000
+LOC-007,Orlando Commerce Center,7500 Presidents Dr,Orlando,FL,32809,Concrete Tilt-Up,Light Industrial & Assembly,25000000
+LOC-008,Fort Lauderdale Gateway,1800 SE 10th Ave,Fort Lauderdale,FL,33316,Reinforced Concrete Post-Tension,Corporate Office / Flex,43000000
+LOC-009,Brunswick Port Facility,1000 Portside Dr,Brunswick,GA,31520,Structural Steel Non-Combustible,Automotive Import Staging,35000000
+LOC-010,Daytona Industrial Park,1450 Mason Ave,Daytona Beach,FL,32117,Masonry Block Wall,Distribution Warehouse,10500000
+LOC-011,Houston Ship Channel Refinery Annex,9200 Clinton Dr,Houston,TX,77029,Fire Resistive Reinforced Concrete,Petrochemical Testing & Storage,78000000
+LOC-012,Dallas Metro Distribution Hub,3800 Telephone Rd,Dallas,TX,75241,Insulated Concrete Tilt-Up,Retail Logistics Center,88000000
+LOC-013,Fort Worth Logistics Depot,4801 Mark IV Pkwy,Fort Worth,TX,76106,Structural Steel & Metal Sheeting,Heavy Equipment Storage,22500000
+LOC-014,San Antonio Cold Vault,5100 Eisenhauer Rd,San Antonio,TX,78218,Insulated Metal on Steel Frame,Cold Storage & Food Packing,42000000
+LOC-015,Austin Tech Manufacturing,2201 E Howard Ln,Austin,TX,78753,Cast-in-Place Concrete,Semiconductor Precision Assembly,126000000
+LOC-016,Beaumont Petrochem Logistics,1850 Interstate 10 S,Beaumont,TX,77707,Reinforced Concrete & Steel,Industrial Drum & Bulk Storage,33000000
+LOC-017,Corpus Christi Bay Warehouse,710 Navigation Blvd,Corpus Christi,TX,78408,Heavy Reinforced Concrete Silo & Shed,Grain & Agricultural Export,29000000
+LOC-018,El Paso Border Logistics,11400 Rojas Dr,El Paso,TX,79936,Masonry Non-Combustible,Cross-Border Freight Consolidation,39500000
+LOC-019,Atlanta Distribution Hub,3400 Southside Industrial Pkwy,Atlanta,GA,30354,Concrete Tilt-Up / Steel Trusses,Regional Parcel Distribution,48000000
+LOC-020,Macon Central Supply Depot,2200 Joe Tamplin Industrial Blvd,Macon,GA,31217,Steel Frame / Metal Walls,Building Materials Warehouse,18500000
+LOC-036,Long Beach Port Terminal Storage,1200 Pier F Ave,Long Beach,CA,90802,Steel Pre-engineered,Container Freight Cargo Depot,104000000
+LOC-038,Fremont Advanced Mobility Plant,45500 Fremont Blvd,Fremont,CA,94538,Fire Resistive Concrete Encased Steel,Auto Parts Staging,155000000
+LOC-001-B,Savannah Logistics Center Ste 100,"1400 Harbor Boulevard, Suite 100",Savannah,GA,31401,Reinforced Concrete,Cold Storage Warehouse,28500000
+LOC-037-ALT,Ontario Inland Superhub (Terminal 2),4500 East Airport Drive Bldg B,Ontario,CA,91761,Concrete Tilt-Up,General Warehouse,88000000
